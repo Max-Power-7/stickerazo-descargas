@@ -2,7 +2,7 @@
 
 Aquí se publican los instaladores de **Stickerazo**, la app para crear paquetes de stickers de WhatsApp y Telegram en lote: sin anuncios, sin cuentas y sin internet (solo lo usa para buscar y descargar sus actualizaciones).
 
-**Página de la app:** https://stickerazo.onrender.com
+**Página de la app:** https://max-power-7.github.io/stickerazo-descargas/
 
 Este repositorio solo contiene las descargas (en [Releases](https://github.com/Max-Power-7/stickerazo-descargas/releases)); el código de la app se mantiene en otro repositorio.
 
