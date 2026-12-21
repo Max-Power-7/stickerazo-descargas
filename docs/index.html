@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8" />
+        <!-- GitHub Pages no permite cabeceras propias: la política de seguridad va en la página. -->
+        <meta
+            http-equiv="Content-Security-Policy"
+            content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'" />
+        <meta name="referrer" content="strict-origin-when-cross-origin" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Stickerazo · Stickers de WhatsApp en lote, gratis y sin anuncios</title>
+        <meta name="description" content="Convierte carpetas enteras de imágenes, GIF y videos en paquetes de stickers para WhatsApp y Telegram. Gratis, sin anuncios y sin internet (solo lo usa para actualizarse), para Android y Windows." />
+        <meta name="theme-color" content="#29a8e0" />
+        <link rel="canonical" href="https://max-power-7.github.io/stickerazo-descargas/" />
+        <link rel="icon" href="/stickerazo-descargas/imagenes/logo.svg" type="image/svg+xml" />
+        <link rel="apple-touch-icon" href="/stickerazo-descargas/imagenes/icono-180.png" />
+
+        <!-- Vista previa al compartir (en el HTML inicial: los rastreadores no ejecutan JavaScript). -->
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="Stickerazo" />
+        <meta property="og:locale" content="es_LA" />
+        <meta property="og:title" content="Stickerazo: ¡stickers de golpe!" />
+        <meta property="og:description" content="Convierte carpetas enteras de imágenes, GIF y videos en paquetes de stickers para WhatsApp y Telegram. Gratis, sin anuncios y sin internet (solo lo usa para actualizarse), para Android y Windows." />
+        <meta property="og:url" content="https://max-power-7.github.io/stickerazo-descargas/" />
+        <meta property="og:image" content="https://max-power-7.github.io/stickerazo-descargas/imagenes/og.png" />
+        <meta property="og:image:secure_url" content="https://max-power-7.github.io/stickerazo-descargas/imagenes/og.png" />
+        <meta property="og:image:type" content="image/png" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta
+            property="og:image:alt"
+            content="Pegote, la mascota de Stickerazo, junto al logo y el lema «¡Stickers de golpe!»" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Stickerazo: ¡stickers de golpe!" />
+        <meta name="twitter:description" content="Convierte carpetas enteras de imágenes, GIF y videos en paquetes de stickers para WhatsApp y Telegram. Gratis, sin anuncios y sin internet (solo lo usa para actualizarse), para Android y Windows." />
+        <meta name="twitter:image" content="https://max-power-7.github.io/stickerazo-descargas/imagenes/og.png" />
+        <meta
+            name="twitter:image:alt"
+            content="Pegote, la mascota de Stickerazo, junto al logo y el lema «¡Stickers de golpe!»" />
+
+        <link rel="preload" href="/stickerazo-descargas/fuentes/Bangers.ttf" as="font" type="font/ttf" crossorigin />
+        <link rel="preload" href="/stickerazo-descargas/fuentes/Fredoka.ttf" as="font" type="font/ttf" crossorigin />
+        <link rel="stylesheet" href="/stickerazo-descargas/estilos.css?v=0.6.0" />
+        <!-- Aplica el tema guardado antes de pintar, para que el modo noche no parpadee. -->
+        <script src="/stickerazo-descargas/tema.js?v=0.6.0"></script>
+        <script src="/stickerazo-descargas/app.js?v=0.6.0" defer></script>
+    </head>
+    <body>
+        <svg class="oculto" aria-hidden="true">
+            <defs>
+                <!-- Logo: sticker con la esquina despegada y un rayo (igual que el ícono de la app). -->
+                <symbol id="logo" viewBox="0 0 64 64">
+                    <rect width="64" height="64" rx="18" fill="#29a8e0" />
+                    <g transform="translate(-22 -22)">
+                        <path d="M37 30H71Q78 30 78 37V62L62 78H37Q30 78 30 71V37Q30 30 37 30Z" fill="#fff" />
+                        <path d="M78 62L62 78V69Q62 62 69 62Z" fill="#b9e4f7" />
+                        <path d="M58 35L42 57H52L47 72L64 49H54Z" fill="#0b6fa4" />
+                    </g>
+                </symbol>
+                <!-- Stickers de muestra: contorno blanco grueso, como los de verdad. -->
+                <symbol id="estrella" viewBox="0 0 100 100">
+                    <path
+                        d="M50 6L62 36L94 38L69 58L78 90L50 72L22 90L31 58L6 38L38 36Z"
+                        fill="#ffd23f"
+                        stroke="#fff"
+                        stroke-width="10"
+                        stroke-linejoin="round"
+                        paint-order="stroke" />
+                    <path
+                        d="M50 6L62 36L94 38L69 58L78 90L50 72L22 90L31 58L6 38L38 36Z"
+                        fill="none"
+                        stroke="#15202b"
+                        stroke-width="3.5"
+                        stroke-linejoin="round" />
+                    <circle cx="42" cy="50" r="4" fill="#15202b" />
+                    <circle cx="58" cy="50" r="4" fill="#15202b" />
+                    <path
+                        d="M42 60Q50 68 58 60"
+                        fill="none"
+                        stroke="#15202b"
+                        stroke-width="3.5"
+                        stroke-linecap="round" />
+                </symbol>
+                <symbol id="paf" viewBox="0 0 120 100">
+                    <path
+                        d="M60 4L70 24L94 10L88 34L116 36L94 52L112 74L84 70L80 96L62 78L42 96L38 70L8 76L26 54L4 36L32 32L26 8L50 24Z"
+                        fill="#ff6b57"
+                        stroke="#fff"
+                        stroke-width="10"
+                        stroke-linejoin="round"
+                        paint-order="stroke" />
+                    <path
+                        d="M60 4L70 24L94 10L88 34L116 36L94 52L112 74L84 70L80 96L62 78L42 96L38 70L8 76L26 54L4 36L32 32L26 8L50 24Z"
+                        fill="none"
+                        stroke="#15202b"
+                        stroke-width="3.5"
+                        stroke-linejoin="round" />
+                    <text
+                        x="60"
+                        y="62"
+                        text-anchor="middle"
+                        font-family="Bangers, sans-serif"
+                        font-size="30"
+                        fill="#fff"
+                        stroke="#15202b"
+                        stroke-width="2"
+                        paint-order="stroke">
+                        ¡PAF!
+                    </text>
+                </symbol>
+                <symbol id="rayo" viewBox="0 0 80 100">
+                    <path
+                        d="M50 4L10 58H36L26 96L70 38H44Z"
+                        fill="#29a8e0"
+                        stroke="#fff"
+                        stroke-width="10"
+                        stroke-linejoin="round"
+                        paint-order="stroke" />
+                    <path
+                        d="M50 4L10 58H36L26 96L70 38H44Z"
+                        fill="none"
+                        stroke="#15202b"
+                        stroke-width="3.5"
+                        stroke-linejoin="round" />
+                </symbol>
+                <symbol id="globo" viewBox="0 0 120 90">
+                    <path
+                        d="M14 8H106Q114 8 114 16V58Q114 66 106 66H52L30 84L34 66H14Q6 66 6 58V16Q6 8 14 8Z"
+                        fill="#fff"
+                        stroke="#fff"
+                        stroke-width="10"
+                        stroke-linejoin="round"
+                        paint-order="stroke" />
+                    <path
+                        d="M14 8H106Q114 8 114 16V58Q114 66 106 66H52L30 84L34 66H14Q6 66 6 58V16Q6 8 14 8Z"
+                        fill="none"
+                        stroke="#15202b"
+                        stroke-width="3.5"
+                        stroke-linejoin="round" />
+                    <text
+                        x="60"
+                        y="47"
+                        text-anchor="middle"
+                        font-family="Bangers, sans-serif"
+                        font-size="24"
+                        fill="#0b6fa4">
+                        ¡JAJAJA!
+                    </text>
+                </symbol>
+            </defs>
+        </svg>
+
+        <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+        <header class="cabecera">
+            <a class="marca" href="#inicio" aria-label="Stickerazo, inicio">
+                <svg class="marca-logo" aria-hidden="true"><use href="#logo" /></svg>
+                <span>Stickerazo</span>
+            </a>
+            <nav class="menu" aria-label="Secciones">
+                <a href="#funciones">Funciones</a>
+                <a href="#como">Cómo va</a>
+                <a href="#descargar">Descargar</a>
+                <a href="#preguntas">Preguntas</a>
+            </nav>
+            <button
+                class="boton-tema"
+                type="button"
+                aria-label="Cambiar entre modo día y modo noche"
+                title="Modo día / noche">
+                <svg class="icono-sol" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="12" r="5" />
+                    <path
+                        d="M12 1v3M12 20v3M1 12h3M20 12h3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1" />
+                </svg>
+                <svg class="icono-luna" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" />
+                </svg>
+            </button>
+        </header>
+
+        <main id="contenido">
+            <section class="portada" id="inicio">
+                <div class="portada-texto">
+                    <p class="etiqueta">Android · Windows · Gratis · Versión 0.6.0</p>
+                    <h1 class="titulo-comic">¡Stickers de golpe!</h1>
+                    <p class="bajada">
+                        Elige una carpeta llena de imágenes, GIF o videos y Stickerazo arma los paquetes de stickers
+                        para WhatsApp y Telegram. <strong>Sin anuncios, sin cuentas y sin internet</strong> (solo lo usa
+                        para actualizarse).
+                    </p>
+                    <div class="acciones">
+                        <a class="boton boton-principal" href="#descargar">Descargar gratis</a>
+                        <a class="boton" href="#como">¿Cómo funciona?</a>
+                    </div>
+                </div>
+
+                <div class="escenario" aria-hidden="true">
+                    <svg class="pegatina p1"><use href="#estrella" /></svg>
+                    <svg class="pegatina p2"><use href="#paf" /></svg>
+                    <svg class="pegatina p3"><use href="#rayo" /></svg>
+                    <svg class="pegatina p4"><use href="#globo" /></svg>
+                    <button class="pegote-boton" type="button" tabindex="-1" title="¡Hola! Soy Pegote">
+                        <!-- Pegote, la mascota: el mismo dibujo que en la app (lienzo de 100 × 100). -->
+                        <svg class="pegote" viewBox="0 0 100 100">
+                            <path
+                                class="pegote-sombra"
+                                d="M28 17H80Q92 17 92 29V71L70 93H28Q16 93 16 81V29Q16 17 28 17Z" />
+                            <path
+                                class="pegote-cuerpo"
+                                d="M24 12H76Q88 12 88 24V66L66 88H24Q12 88 12 76V24Q12 12 24 12Z" />
+                            <path class="pegote-pliegue" d="M88 66L70.4 70.4Q66 66 66 71.5V88Z" />
+                            <ellipse class="pegote-mejilla" cx="27" cy="60" rx="6" ry="3.5" />
+                            <ellipse class="pegote-mejilla" cx="71" cy="60" rx="6" ry="3.5" />
+                            <g class="pegote-ojos">
+                                <ellipse cx="37" cy="44" rx="4.5" ry="6.5" />
+                                <ellipse cx="61" cy="44" rx="4.5" ry="6.5" />
+                                <circle class="brillo" cx="38.5" cy="42.6" r="1.8" />
+                                <circle class="brillo" cx="62.5" cy="42.6" r="1.8" />
+                            </g>
+                            <g class="pegote-ojos-felices">
+                                <path d="M32 45.5Q37 38 42 45.5" />
+                                <path d="M56 45.5Q61 38 66 45.5" />
+                            </g>
+                            <path class="pegote-boca" d="M39 61Q49 72 59 61" />
+                            <g class="pegote-boca-festejo">
+                                <path d="M37 60Q49 82 61 60Z" />
+                                <circle cx="49" cy="69.5" r="3.5" />
+                            </g>
+                        </svg>
+                    </button>
+                    <p class="pegote-nombre">Pegote</p>
+                </div>
+            </section>
+
+            <ul class="cifras" aria-label="En números">
+                <li><strong>30</strong><span>stickers por paquete, armados solos</span></li>
+                <li><strong>512 px</strong><span>ajuste automático al tamaño de WhatsApp</span></li>
+                <li><strong>0</strong><span>anuncios, cuentas o datos enviados</span></li>
+                <li><strong>Gratis</strong><span>sin compras, suscripciones ni versión «pro»</span></li>
+            </ul>
+
+            <section class="seccion" id="funciones">
+                <h2 class="titulo-seccion">Todo lo que trae</h2>
+                <div class="tarjetas">
+                    <article class="tarjeta aparece">
+                        <span class="tarjeta-icono" aria-hidden="true">📁</span>
+                        <h3>Carpetas enteras en lote</h3>
+                        <p>
+                            Elige una carpeta (con subcarpetas, si quieres) y salen todos los paquetes de una. ¿Ya la
+                            tienes armada con 30 o menos? Se vuelve un paquete directo, con su nombre.
+                        </p>
+                    </article>
+                    <article class="tarjeta aparece">
+                        <span class="tarjeta-icono" aria-hidden="true">✂️</span>
+                        <h3>Editor de verdad</h3>
+                        <p>
+                            Recorte con formas, texto con 12 fuentes, emojis, dibujo, borrador, varita por color,
+                            filtros y el contorno blanco de sticker.
+                        </p>
+                    </article>
+                    <article class="tarjeta aparece">
+                        <span class="tarjeta-icono" aria-hidden="true">🎞️</span>
+                        <h3>Animados</h3>
+                        <p>
+                            Desde videos, GIF o WebP animados: eliges el tramo (hasta 10 s) y la fluidez, y queda un
+                            sticker animado listo para WhatsApp.
+                        </p>
+                    </article>
+                    <article class="tarjeta aparece">
+                        <span class="tarjeta-icono" aria-hidden="true">✅</span>
+                        <h3>Respeta lo que ya sirve</h3>
+                        <p>
+                            Si un archivo ya es un sticker válido de WhatsApp, se guarda tal cual: sin recomprimir, sin
+                            perder calidad y sin tocar su animación.
+                        </p>
+                    </article>
+                    <article class="tarjeta aparece">
+                        <span class="tarjeta-icono" aria-hidden="true">🔒</span>
+                        <h3>Archivados con PIN</h3>
+                        <p>
+                            Los paquetes privados se esconden del inicio y solo se abren con tu PIN. Tampoco salen en
+                            capturas de pantalla.
+                        </p>
+                    </article>
+                    <article class="tarjeta aparece">
+                        <span class="tarjeta-icono" aria-hidden="true">💾</span>
+                        <h3>Respaldos y .wastickers</h3>
+                        <p>
+                            Guarda todos tus paquetes en un .zip, compártelos como .wastickers y recupéralos en otro
+                            teléfono o en la PC.
+                        </p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="seccion" id="como">
+                <h2 class="titulo-seccion">Así de fácil</h2>
+                <ol class="vinetas">
+                    <li class="vineta aparece">
+                        <span class="vineta-numero">1</span>
+                        <h3>Elige</h3>
+                        <p>Una carpeta, varias imágenes, GIF o videos. También desde la galería con «Compartir».</p>
+                    </li>
+                    <li class="vineta aparece">
+                        <span class="vineta-numero">2</span>
+                        <h3>Revisa</h3>
+                        <p>Mira las miniaturas, desmarca lo que no va y edita lo que quieras antes de crear.</p>
+                    </li>
+                    <li class="vineta aparece">
+                        <span class="vineta-numero">3</span>
+                        <h3>¡Pega!</h3>
+                        <p>Toca «Agregar a WhatsApp» (o Telegram) y los paquetes aparecen en tus chats.</p>
+                    </li>
+                </ol>
+            </section>
+
+            <section class="seccion" id="descargar">
+                <h2 class="titulo-seccion">Descárgalo gratis</h2>
+                <div class="descargas">
+                    <article class="descarga aparece">
+                        <h3>Android</h3>
+                        <p class="descarga-dato">Android 8.0 o superior · 56,2 MB</p>
+                        <p>
+                            La app completa: lotes, editor, animados, sonido y envío directo a WhatsApp, WhatsApp
+                            Business y Telegram.
+                        </p>
+                        <a class="boton boton-principal" href="https://github.com/Max-Power-7/stickerazo-descargas/releases/download/v0.6.0/stickerazo-0.6.0.apk">Descargar APK</a>
+                        <p class="descarga-nota">
+                            Como no viene de Play Store, Android te pedirá permitir «instalar apps desconocidas» para tu
+                            navegador o administrador de archivos.
+                        </p>
+                    </article>
+                    <article class="descarga aparece">
+                        <h3>Windows</h3>
+                        <p class="descarga-dato">Windows 10 u 11 de 64 bits · 13,7 MB</p>
+                        <p>
+                            Crea y edita paquetes con el ratón y pásalos al teléfono como .wastickers o respaldo:
+                            WhatsApp para PC no deja agregar paquetes de otras apps.
+                        </p>
+                        <a class="boton boton-principal" href="https://github.com/Max-Power-7/stickerazo-descargas/releases/download/v0.6.0/stickerazo-0.6.0-windows.zip">Descargar para Windows</a>
+                        <p class="descarga-nota">
+                            Es portátil: descomprime el .zip y abre <code>stickerazo.exe</code>. Windows puede avisar
+                            porque la app no está firmada; elige «Más información» y «Ejecutar de todas formas».
+                        </p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="seccion" id="preguntas">
+                <h2 class="titulo-seccion">Preguntas</h2>
+                <div class="preguntas">
+                    <details class="aparece">
+                        <summary>¿Es gratis de verdad?</summary>
+                        <p>
+                            Sí. No tiene anuncios, compras ni cuentas. Las descargas están en
+                            <a href="https://github.com/Max-Power-7/stickerazo-descargas/releases/tag/v0.6.0">GitHub</a>, con la huella SHA-256 de cada archivo para
+                            comprobar que no se modificaron.
+                        </p>
+                    </details>
+                    <details class="aparece">
+                        <summary>¿Necesita internet?</summary>
+                        <p>
+                            Solo para buscar y descargar sus actualizaciones: al abrirse revisa si hay una versión nueva
+                            y, si quieres, la instala desde ahí mismo. Todo lo demás se procesa en tu teléfono o tu PC:
+                            tus imágenes no salen de tu dispositivo y la app no envía datos tuyos. La búsqueda se puede
+                            apagar en Ajustes.
+                        </p>
+                    </details>
+                    <details class="aparece">
+                        <summary>¿Puedo pasar a la app los stickers que ya tengo en WhatsApp?</summary>
+                        <p>
+                            WhatsApp no deja que otras apps lean sus paquetes. Lo práctico es reunir los stickers en
+                            carpetas (una por paquete) y usar «Desde una carpeta»: los que ya son stickers válidos se
+                            guardan tal cual, sin perder calidad.
+                        </p>
+                    </details>
+                    <details class="aparece">
+                        <summary>¿Los stickers con sonido suenan en WhatsApp?</summary>
+                        <p>
+                            Todavía no: WhatsApp no acepta sonido en paquetes de otras apps. Stickerazo exporta esos
+                            stickers como video para que los termines en el editor de WhatsApp.
+                        </p>
+                    </details>
+                    <details class="aparece">
+                        <summary>¿Hay versión para iPhone?</summary>
+                        <p>Por ahora no: solo Android y Windows.</p>
+                    </details>
+                </div>
+            </section>
+
+            <section class="seccion privacidad" id="privacidad">
+                <h2 class="titulo-seccion">Privacidad</h2>
+                <p>
+                    La app solo se conecta a internet para buscar y descargar sus actualizaciones (lee un archivo
+                    público, sin enviar datos tuyos); no tiene anuncios ni rastreadores y no crea cuentas: tus paquetes
+                    viven solo en tu dispositivo y en los respaldos que tú decidas guardar. Esta página tampoco usa
+                    cookies ni estadísticas; solo recuerda en tu navegador si prefieres el modo día o noche.
+                </p>
+            </section>
+        </main>
+
+        <footer class="pie">
+            <svg class="pie-logo" aria-hidden="true"><use href="#logo" /></svg>
+            <p class="pie-marca">Stickerazo 0.6.0 · Stickers de golpe: en lote, sin anuncios y sin internet (solo lo usa para actualizarse)</p>
+            <p class="creditos">Idea y desarrollo: <strong>Jean Paul Luna Flores</strong> · Hecho con <strong>Claude Code · Claude Opus 5.5</strong></p>
+            <p class="creditos-suaves">
+                Licencia MIT · Fuentes Bangers, Fredoka y Nunito (SIL Open Font License:
+                <a href="/stickerazo-descargas/fuentes/bangers-OFL.txt">Bangers</a>, <a href="/stickerazo-descargas/fuentes/fredoka-OFL.txt">Fredoka</a>,
+                <a href="/stickerazo-descargas/fuentes/nunito-OFL.txt">Nunito</a>) · WhatsApp y Telegram son marcas de sus dueños; Stickerazo
+                no está afiliada a ellas.
+            </p>
+            <p class="creditos-suaves">© 2026 Jean Paul Luna Flores</p>
+        </footer>
+    </body>
+</html>
